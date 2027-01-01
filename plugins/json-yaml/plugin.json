@@ -3,7 +3,7 @@
   "manifestVersion": 1,
   "type": "declarative",
   "license": "MIT",
-  "id": "winc.json-yaml",
+  "id": "actions-bot-builder.json-yaml",
   "name": "%plugin.name%",
   "version": "1.0.0",
   "winc": ">=0.4.0",
